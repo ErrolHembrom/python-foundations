@@ -24,3 +24,19 @@
 
 # Your code below this line
 
+while True:
+    user = input("How many users? ")
+    if user.isdecimal():
+        break
+    else:
+        print("Please type a whole number.")
+print(f'OK: {user} users')
+
+days = 14
+while days > 0:
+    if days not in (14, 7, 3, 1):
+        days = days - 1
+        continue
+    print(f'{days} days left')
+    days = days - 1
+print('Trial ended')
